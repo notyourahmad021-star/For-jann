@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Jann ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fceabb, #f8b500);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            width: 85%;
+            max-width: 350px;
+        }
+        h1 { color: #d35400; font-size: 28px; margin-bottom: 10px; }
+        p { font-size: 16px; color: #666; line-height: 1.4; }
+        #message {
+            margin: 30px 0;
+            font-size: 18px;
+            font-weight: 600;
+            color: #2c3e50;
+            min-height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        button {
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4);
+            transition: 0.3s;
+        }
+        button:active { transform: scale(0.9); }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hi Jann! ❤️</h1>
+        <p>I know family problems are stressful, but I'm always standing right next to you.</p>
+        
+        <div id="message">Click the button below...</div>
+        
+        <button onclick="showLove()">Push for a Smile 😊</button>
+    </div>
+
+    <script>
+        function showLove() {
+            const lines = [
+                "You are the strongest person I know. 💪",
+                "Don't let the stress hide your beautiful smile. 😊",
+                "Everything will be okay, I promise. ❤️",
+                "I'm so proud of how you handle everything. ✨",
+                "Just remember, I'm only one call away. 🫂",
+                "You are my whole world, Jann. 🌍❤️",
+                "Take a deep breath. You've got this! 🌸",
+                "I love you more than any problem in this world. 😘"
+            ];
+            
+            const display = document.getElementById('message');
+            const random = Math.floor(Math.random() * lines.length);
+            
+            // Simple animation effect
+            display.style.opacity = 0;
+            setTimeout(() => {
+                display.innerText = lines[random];
+                display.style.opacity = 1;
+            }, 200);
+        }
+    </script>
+</body>
+</html>
